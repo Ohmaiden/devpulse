@@ -1,0 +1,23 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.db
+backend/.pytest_cache/
+*.pyc
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Env
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Editor / OS
+.DS_Store
+.vscode/
+*.log
